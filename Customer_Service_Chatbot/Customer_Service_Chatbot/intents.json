@@ -1,0 +1,29 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": ["Hi", "Hello", "Hey there", "Is anyone online?", "Good morning"],
+      "responses": ["Hello! Welcome to Customer Support. How can I assist you today?", "Hi there! How can I help?"]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": ["Bye", "See you later", "Goodbye", "I am leaving"],
+      "responses": ["Thank you for reaching out. Have a wonderful day!", "Goodbye! Let us know if you need anything else."]
+    },
+    {
+      "tag": "hours",
+      "patterns": ["When do you open?", "What are your hours?", "Operating schedule"],
+      "responses": ["Our customer support team is available Monday through Friday from 9:00 AM to 6:00 PM."]
+    },
+    {
+      "tag": "delivery",
+      "patterns": ["Where is my package?", "Track my order", "Check delivery status"],
+      "responses": ["You can track your order status in real-time by clicking the tracking link sent to your registered email address."]
+    },
+    {
+      "tag": "refunds",
+      "patterns": ["I want a refund", "Can I return an item?", "Get my money back"],
+      "responses": ["We offer a hassle-free 30-day return policy. Items must be unused and in their original packaging."]
+    }
+  ]
+}
